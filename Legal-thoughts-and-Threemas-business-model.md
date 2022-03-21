@@ -1,5 +1,3 @@
-# Legal thoughts about a Matrix-Threema-Bridge
-
 We're big fans of Threema. We've used this messenger for many years, and still think it's a great choice for many purposes. We also applaud the fact that Threema chose to [open source their client applications](https://threema.ch/en/open-source). That's a bold and idealistic decision. And we understand how hard it is to find sustainable business models for Open Source projects. So with our Matrix bridge, we do not want to hurt Threema by driving away customers or reducing their revenue in any way.
 
 However, despite being Open Source, Threema still is a little bit of a walled garden for private customers. Threema is lacking the ecosystem and interfacing possibilities that some of the alternatives like Telegram and Signal offer and we want to change that. We are fully aware that we will still be using Threemas server infrastructure, and it's only appropriate to pay for this usage.
