@@ -25,3 +25,5 @@ The other solution would be to use Threemas [official "Gateway API" product](htt
 
 ## Conclusion
 Because we are only passionate open source developers, we do not want to get into any kind of legal dispute with Threema. Which is why we will be starting our development efforts with the "Gateway" approach. This seems like a good task to familiarize ourselves with both technology worlds (Threema and Matrix). And maybe we can build some good will and when we have something to show, we can contact Threema and see if we can get their blessing for the "Client approach", too.
+
+We're looking forward to get your feedback on this topic. Please feel free to [join the discussion](https://github.com/bitbatter/Threematrix/discussions/2).
