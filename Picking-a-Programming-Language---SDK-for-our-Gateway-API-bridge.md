@@ -8,8 +8,10 @@ Threema offers the following SDKs according to their official Gateway API docume
 - [Python](https://github.com/lgrahl/threema-msgapi-sdk-python)
 - [Rust](https://github.com/dbrgn/threema-gateway-rs/)
 
+In general most of the Threema SDK seem to be thin wrappers around their REST API. So we could also build something like this in any other language that does HTTP.
+
 ## Matrix SDKs: too many to list
-The Matrix side of things has a lot more options. There's too many to list them all here. It seems that all of the languages mentioned above also have some kind of SDK for Matrix available – except PHP (the reason seems to be that there is no `libolm` suport/binding for PHP).
+The Matrix side of things has a lot more options. There's too many to list them all here. It seems that all of the languages mentioned above also have some kind of SDK for Matrix available – except PHP (the reason seems to be that there is no `libolm` suport/binding for PHP). In general the Matrix SDKs seem to have more logic / are heavier than the Threema SDKs.
 
 As for our personal preferences and experiences: We both have a degree in technical Computer Science, so we have experiences in many languages (both low- and high-level, compiled and interpreted) and also know how to quickly learn a new language. From the languages mentioned by Threema, we do have noteworthy experience in Java and PHP.
 
