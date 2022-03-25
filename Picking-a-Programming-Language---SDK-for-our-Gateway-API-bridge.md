@@ -9,7 +9,7 @@ Threema offers the following SDKs according to their official Gateway API docume
 - [Rust](https://github.com/dbrgn/threema-gateway-rs/)
 
 ## Matrix SDKs: too many to list
-The Matrix side of things has a lot more options. There's too many to list them all here. It seems that all of the languages mentioned above also have some kind of SDK for Matrix available – except PHP (the reasone seems to be that there is no `libolm` suport/binding for PHP).
+The Matrix side of things has a lot more options. There's too many to list them all here. It seems that all of the languages mentioned above also have some kind of SDK for Matrix available – except PHP (the reason seems to be that there is no `libolm` suport/binding for PHP).
 
 As for our personal preferences and experiences: We both have a degree in technical Computer Science, so we have experiences in many languages (both low- and high-level, compiled and interpreted) and also know how to quickly learn a new language. From the languages mentioned by Threema, we do have noteworthy experience in Java and PHP.
 
