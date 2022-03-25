@@ -1,12 +1,12 @@
 To get started with actual implementation work, we need to pick a tech stack for this project. Since there are two sides involved (Matrix and Threema), we also need to decide if we will use the same language for both sides of the bridge or if we want to have bridge made out of multiple parts (which could be written in separate languages).
 
 ## Official Threema SDKs
-In terms of official SDK support, Threema offers the following according to their Gateway API documentation:
+Threema offers the following SDKs according to their official Gateway API documentation – despite some of these SDKs belonging to private GitHub accounts.
 - Java
 - PHP
 - .net
-- Python
-- Rust
+- [Python](https://github.com/lgrahl/threema-msgapi-sdk-python)
+- [Rust](https://github.com/dbrgn/threema-gateway-rs/)
 
 ## Matrix SDKs: too many to list
 The Matrix side of things has a lot more options. There's too many to list them all here. It seems that all of the languages mentioned above also have some kind of SDK for Matrix available – except PHP (the reasone seems to be that there is no `libolm` suport/binding for PHP).
